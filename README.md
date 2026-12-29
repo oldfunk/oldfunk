@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/rule-night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/rule-day.svg">
-  <img alt="" src="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/rule-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/rule-night-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/rule-day-v2.svg">
+  <img alt="" src="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/rule-day-v2.svg">
 </picture>
 
 # oldfunk
