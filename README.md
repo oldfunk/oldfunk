@@ -7,6 +7,7 @@
 # oldfunk
 
 > 独立开发者，做研究工具与一台氛围电台。
+> *Independent developer — research tools and an ambient Lo-Fi radio.*
 
 ## 项目
 
@@ -17,4 +18,4 @@
 
 ## 链接
 
-[lofi.fringelatent.ccwu.cc](https://lofi.fringelatent.ccwu.cc/) · [哔哩哔哩 @funkyyan](https://space.bilibili.com/14930247)
+[lofi.fringelatent.ccwu.cc](https://lofi.fringelatent.ccwu.cc/) · [Bilibili @funkyyan](https://space.bilibili.com/14930247)
