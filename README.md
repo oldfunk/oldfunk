@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="oldfunk — 白天做量化工具，晚上做氛围电台" src="assets/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/banner-light.png">
+  <img alt="oldfunk — 白天做量化工具，晚上做氛围电台" src="https://raw.githubusercontent.com/oldfunk/oldfunk/main/assets/banner-light.png">
 </picture>
 
 # oldfunk
